@@ -8,7 +8,7 @@ function Header() {
       {/* контент */}
       <div className="relative z-10">
         <h1 className="text-5xl md:text-6xl font-extrabold tracking-wide mb-3">
-          Данило
+          Данилa
         </h1>
 
         <p className="text-xl md:text-2xl text-slate-300 italic mb-4">
